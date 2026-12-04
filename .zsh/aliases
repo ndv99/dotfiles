@@ -29,6 +29,9 @@ alias dce="docker compose exec"
 # "lxc" commands
 alias lxcl="watch lxc list --all-projects"
 
+# "maas" commands
+alias newmaas="$HOME/.dotfiles/scripts/launch-maas-lxd.sh"
+
 # misc
 alias ns="notify-send"
 alias nwd="notify-when-done"

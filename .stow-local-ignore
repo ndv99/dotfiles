@@ -21,3 +21,4 @@ _darcs
 ^/COPYING
 
 cloud-config.yaml
+^/scripts
