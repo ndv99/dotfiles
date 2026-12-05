@@ -56,4 +56,5 @@ set number relativenumber
 " Enable autocomplete - use CTRL + N to activate
 set wildmode=longest,list,full
 
-
+" disable the annoying fucking bells and shit
+set belloff=all
